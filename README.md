@@ -144,6 +144,9 @@ My MSc dissertation explored machine learning explainability and model stability
 
 📧 Email: mansipc07@gmail.com
 
+📂 Portfolio: https://portfolio-12fq.onrender.com/
+
+
 ---
 
 ### Building. Experimenting. Learning. Improving. 🚀
