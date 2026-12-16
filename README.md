@@ -1,154 +1,95 @@
-# Hi, I'm Mansi Chavan 👋
+Hi, I'm Mansi Chavan 👋
+Cloud Computing Graduate | AI & Machine Learning | Python | AWS | DevOps
 
-### Cloud Engineer | AI & Machine Learning | Python | AWS | DevOps
+MSc Cloud Computing graduate from the University of Leicester, passionate about Cloud Engineering, Artificial Intelligence, Machine Learning and Software Development.
 
-Building intelligent applications, engineering cloud infrastructure, and exploring the intersection of **Artificial Intelligence and Cloud Computing.**
+Interested in building intelligent applications, automating infrastructure and developing scalable technology solutions.
 
-MSc Cloud Computing graduate and Computer Science Engineer passionate about developing practical technology solutions, automating infrastructure, and building reliable, scalable applications.
+📍 Leicester, United Kingdom
+🎓 MSc Cloud Computing — University of Leicester
 
-📍 Leicester, United Kingdom  
-🎓 MSc Cloud Computing — University of Leicester  
-💻 Interested in Cloud Engineering, AI Engineering, Machine Learning and Generative AI.
+🚀 Featured Projects
+🤖 Explainable AI & Model Monitoring
 
----
+Machine learning application combining predictions, explainability and monitoring.
 
-## 🚀 What I'm Building
+Tech: Python | Scikit-learn | SHAP | FastAPI | Streamlit | Docker | AWS
 
-Currently developing projects that combine AI, software engineering and cloud infrastructure.
+🧠 RAG Document Assistant
 
-### 🤖 Explainable AI & Model Monitoring Platform
-**Status: Completed**
+Exploring AI-powered document processing, semantic search and context-aware question answering.
 
-An end-to-end machine learning platform focused on prediction, model explainability and monitoring.
+Tech: Python | FastAPI | LLMs | Embeddings | Chroma | PostgreSQL
 
-- Machine learning predictions using Scikit-learn.
-- Model explainability using SHAP.
-- Prediction API using FastAPI.
-- Interactive monitoring dashboard using Streamlit.
-- Data drift detection and model monitoring.
+🏢 CAPO – Business Management Platform
 
-**Technologies:** Python | Scikit-learn | SHAP | FastAPI | Streamlit | Docker | AWS
+Developing a multi-tenant full-stack application with authentication, customer management and secure business workspaces.
 
-### 🧠 Retrieval-Augmented Generation (RAG) Assistant
-**Status: In Progress**
+Tech: React | TypeScript | Node.js | Express | PostgreSQL | Firebase
 
-Building an AI-powered document assistant that allows users to upload documents, ask questions and receive context-aware answers with source citations.
+📚 BOOKLOOP – Book Exchange Platform
 
-- Document processing and text extraction.
-- Embeddings and vector search.
-- Retrieval-Augmented Generation (RAG).
-- LLM-powered question answering.
-- Evaluation of answer quality and reliability.
-- Cloud deployment and infrastructure automation.
+Developed a full-stack platform for discovering, exchanging and purchasing second-hand books.
 
-**Technologies:** Python | FastAPI | LLMs | Embeddings | Chroma | PostgreSQL | Docker | Terraform | GitHub Actions | AWS
+Tech: React | TypeScript | Node.js | Express | REST APIs
 
----
+GitHub Repository
 
-## ☁️ Cloud & Infrastructure Projects
+☁️ AWS Cloud Projects
+EC2 monitoring and CloudWatch alerting.
+Automated EC2-to-S3 backups.
+S3 static website hosting with CloudFront.
+Three-tier AWS architecture using Terraform.
+Ubuntu server deployment using Nginx.
 
-### AWS EC2 Monitoring & Alerting System
-- Configured CloudWatch monitoring for CPU, memory and disk metrics.
-- Implemented memory-usage alarms.
-- Integrated SNS for automated email notifications.
-- Used IAM roles and CloudWatch Agent.
+Tech: AWS | EC2 | S3 | IAM | VPC | CloudWatch | Terraform | Docker
 
-### AWS Cloud Backup Automation
-- Developed automated EC2-to-S3 backup workflows.
-- Implemented IAM roles for secure AWS access.
-- Automated scheduled backups using Bash and cron.
-- Used S3 versioning to improve backup reliability.
+🛠️ Technical Skills
+Cloud: AWS, EC2, S3, IAM, VPC, RDS, CloudWatch
+AI/ML: Python, Scikit-learn, SHAP, LIME
+Generative AI: LLMs, RAG Concepts, Embeddings, Gemini API
+Programming: Python, JavaScript, TypeScript, SQL, Bash
+Frontend: React, HTML, CSS, Tailwind CSS
+Backend: Node.js, Express.js, Flask, FastAPI
+Databases: PostgreSQL, SQL, Drizzle ORM
+DevOps: Docker, Terraform, GitHub Actions, CI/CD
+Systems: Linux, Ubuntu, SSH, Nginx
+Tools: Git, GitHub, VS Code, Postman
+🎓 Education
 
-### AWS Static Website Hosting
-- Hosted a static website using Amazon S3.
-- Configured CloudFront for content delivery.
-- Implemented IAM permissions.
+MSc Cloud Computing
+University of Leicester, UK | 2025–2026
 
-### EC2 Web Server Deployment
-- Deployed an Ubuntu web server on AWS EC2.
-- Configured Nginx and security groups.
-- Connected through SSH and deployed a website.
+B.Tech Computer Science and Engineering
+MGM College of Engineering, India | 2020–2024
 
----
+🔬 Research
 
-## 🛠️ Technical Skills
+Explainable Machine Learning and Model Stability
 
-### Cloud Computing
-AWS, EC2, S3, IAM, VPC, CloudFront, RDS
+Dataset containing 30,000+ records.
+Random Forest model with 85.28% accuracy.
+Achieved 0.914 AUC-ROC.
+Applied SHAP and LIME for explainability.
+Developed a six-page Streamlit dashboard.
+🎯 Current Interests
+Cloud Engineering & AWS Architecture
+Artificial Intelligence & Generative AI
+Machine Learning & MLOps
+RAG & LLM Applications
+DevOps & Infrastructure as Code
+Docker, Terraform & CI/CD
+Cloud-Native Applications
+📫 Let's Connect
 
-### AI & Machine Learning
-Python, Scikit-learn, SHAP, LIME, Model Explainability
+💼 LinkedIn
 
-### Generative AI
-RAG, LLMs, Embeddings, Vector Search
+💻 GitHub
 
-### Backend Development
-FastAPI, Flask, REST APIs
+🌐 Portfolio
 
-### DevOps & Automation
-Docker, Terraform, GitHub Actions, Bash
+📧 mansipc07@gmail.com
 
-### Operating Systems
-Linux, Ubuntu, SSH, Nginx
+Building. Experimenting. Learning. Improving. 🚀
 
-### Monitoring
-CloudWatch, CloudWatch Agent, SNS
-
-### Web Technologies
-HTML, CSS, JavaScript
-
----
-
-## 🎓 Education
-
-**MSc Cloud Computing**  
-University of Leicester, United Kingdom | 2025 – 2026
-
-**B.Tech Computer Science and Engineering**  
-MGM College of Engineering, India | 2020 – 2024
-
----
-
-## 🔬 Research & Academic Work
-
-### Explainable Machine Learning and Model Stability
-
-My MSc dissertation explored machine learning explainability and model stability.
-
-- Developed a Random Forest classification model.
-- Analysed a dataset containing 30,000+ records.
-- Achieved 85.28% accuracy and 0.914 AUC-ROC.
-- Explored model explainability using SHAP and LIME.
-- Developed a six-page interactive Streamlit dashboard.
-
----
-
-## 🎯 Current Interests
-
-- Artificial Intelligence Engineering
-- Generative AI and LLM Applications
-- Cloud-Native AI Applications
-- AWS Cloud Architecture
-- Machine Learning Operations (MLOps)
-- Infrastructure as Code
-- CI/CD and Deployment Automation
-- Scalable and Reliable Software Systems
-
----
-
-## 📫 Let's Connect
-
-💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/mansi-chavan-31543524b/)
-
-💻 GitHub: [Explore my repositories](https://github.com/MansiC7)
-
-📧 Email: mansipc07@gmail.com
-
-📂 Portfolio: https://portfolio-12fq.onrender.com/
-
-
----
-
-### Building. Experimenting. Learning. Improving. 🚀
-
-*Exploring what becomes possible when AI meets Cloud Engineering.*
+#CloudComputing #AWS #CloudEngineering #ArtificialIntelligence #MachineLearning #Python #GenerativeAI #DevOps #SoftwareEngineering #WomenInTech
